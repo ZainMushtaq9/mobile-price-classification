@@ -1,0 +1,13 @@
+feature,value,n,target_rate
+blue,0,1010,1.477
+blue,1,990,1.523
+dual_sim,0,981,1.48
+dual_sim,1,1019,1.519
+four_g,0,957,1.483
+four_g,1,1043,1.516
+three_g,0,477,1.453
+three_g,1,1523,1.515
+touch_screen,0,994,1.534
+touch_screen,1,1006,1.466
+wifi,0,986,1.479
+wifi,1,1014,1.521
